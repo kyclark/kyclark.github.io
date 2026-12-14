@@ -1,19 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Ken Youens-Clark</title>
-    <meta name="elm-land" content="0.20.1">
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ken Youens-Clark: software engineer and author of Tiny Python Projects, Mastering Python for Bioinformatics, and Command-Line Rust.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
-    <link rel="stylesheet" href="/site.css">
-    <link rel="icon" type="image/png" href="/img/logo.png">
-    <script type="module" crossorigin src="/assets/index-DSz8g8Dt.js"></script>
-  </head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ken Youens-Clark</title>
+  <meta name="description" content="Ken Youens-Clark: software engineer and author of Tiny Python Projects, Mastering Python for Bioinformatics, and Command-Line Rust.">
+  <meta property="og:title" content="Ken Youens-Clark">
+  <meta property="og:description" content="Ken Youens-Clark: software engineer and author of Tiny Python Projects, Mastering Python for Bioinformatics, and Command-Line Rust.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kyclark.github.io/">
+  <meta property="og:image" content="https://kyclark.github.io/img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="/site.css">
+  <link rel="icon" type="image/png" href="/img/logo.png">
+</head>
 <body>
+  <header class="bar">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/img/logo.png" alt="">Ken Youens-Clark</a>
+      <nav class="nav" aria-label="Main">
+        <a href="/" aria-current="page">Home</a>
+        <a href="/resume/">Resume</a>
+        <a href="/software/">Software</a>
+        <a href="/books/">Books</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+<section class="hero">
+  <h1>Ken Youens-Clark</h1>
+  <p class="lead">Software engineer and author. Senior Scientific Developer in the lab of Dr. Travis Wheeler at the University of Arizona, writing fast Rust tools for bioinformatics, and teaching developers to test their code.</p>
+  <div class="actions">
+    <a class="btn primary" href="/resume/">Resume</a>
+    <a class="btn" href="https://github.com/kyclark">GitHub</a>
+    <a class="btn" href="https://orcid.org/0000-0001-9961-144X">Publications</a>
+    <a class="btn" href="mailto:kyclark@gmail.com">Email</a>
+  </div>
+</section>
+
+<section class="section" id="books">
+  <div class="section-head">
+    <h2>Books</h2>
+    <a class="more" href="/books/">All about the books</a>
+  </div>
+  <div>
+    <div class="books">
+<article class="book">
+  <img src="/img/clr.jpg" alt="Command-Line Rust cover">
+  <div>
+    <h3><a href="https://www.oreilly.com/library/view/command-line-rust/9781098109424/">Command-Line Rust</a></h3>
+    <span class="meta">O&#39;Reilly, 2024</span>
+    <p class="desc">Learn Rust by rewriting common Unix command-line programs.</p>
+    <span class="desc"><a href="https://www.amazon.com/Command-Line-Rust-Project-Based-Primer-Writing/dp/1098109430">Buy</a> · <a href="https://github.com/kyclark/command-line-rust">Code on GitHub</a></span>
+  </div>
+</article>
+
+<article class="book">
+  <img src="/img/biofx_python.jpg" alt="Mastering Python for Bioinformatics cover">
+  <div>
+    <h3><a href="https://py4bfx.com/">Mastering Python for Bioinformatics</a></h3>
+    <span class="meta">O&#39;Reilly, 2021</span>
+    <p class="desc">Small functions, tests and types, through Rosalind challenges.</p>
+    <span class="desc"><a href="https://www.amazon.com/Mastering-Python-Bioinformatics-Documented-Computing-ebook/dp/B0949QP5VJ">Buy</a> · <a href="https://github.com/kyclark/biofx_python">Code on GitHub</a></span>
+  </div>
+</article>
+
+<article class="book">
+  <img src="/img/tpp-cover.jpg" alt="Tiny Python Projects cover">
+  <div>
+    <h3><a href="https://tinypythonprojects.com/">Tiny Python Projects</a></h3>
+    <span class="meta">Manning, 2020</span>
+    <p class="desc">Short command-line programs that must pass a provided test suite.</p>
+    <span class="desc"><a href="https://www.amazon.com/Tiny-Python-Projects-testing-puzzles-ebook/dp/B09781TPXB">Buy</a> · <a href="https://github.com/kyclark/tiny_python_projects">Code on GitHub</a></span>
+  </div>
+</article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="featured">
+  <div class="section-head">
+    <h2>Featured</h2>
+    <a class="more" href="/software/">Software</a>
+  </div>
+  <div>
+    <div class="grid two">
+<a class="card" href="https://kyclark.github.io/sql-er/">
+  <div class="mark" aria-hidden="true"><i style="background: #0B6BCB; border-radius: 5px"></i><i style="background: #D5D8DD; border-radius: 13px"></i><i style="background: #0B6BCB; border-radius: 5px"></i></div>
+  <b>sql-er</b>
+  <span class="desc">Paste SQL CREATE TABLE statements and get an entity-relationship diagram, drawn in your browser. Also a command-line tool.</span>
+</a>
+
+<a class="card" href="https://kyclark.github.io/wordr/">
+  <div class="mark" aria-hidden="true"><i style="background: #3A43A8; border-radius: 5px"></i><i style="background: #F0B429; border-radius: 13px"></i><i style="background: #E6E8EC; border-radius: 5px"></i><i style="background: #3A43A8; border-radius: 5px"></i></div>
+  <b>wordr</b>
+  <span class="desc">Guess the word: a daily word and unlimited practice, four to seven letters. Add it to an iPhone&#39;s home screen to keep it with your apps.</span>
+</a>
+
+<a class="card" href="https://kyclark.github.io/camr/">
+  <div class="mark" aria-hidden="true"><i style="background: #FF4F00; border-radius: 13px"></i><i style="background: #D6D8DC; border-radius: 13px"></i><i style="background: #FF4F00; border-radius: 5px"></i></div>
+  <b>camr</b>
+  <span class="desc">Build a shape that, turned on an axle, traces the wave you are given. Explore shapes, hear their waves, or play the levels.</span>
+</a>
+
+<a class="card" href="/frogs/">
+  <div class="mark" aria-hidden="true"><i style="background: #5DAA3C; border-radius: 13px"></i><i style="background: #5DAA3C; border-radius: 13px"></i><i style="background: #FFFFFF; box-shadow: inset 0 0 0 2px #16181D; border-radius: 13px"></i><i style="background: #5DAA3C; border-radius: 13px"></i><i style="background: #5DAA3C; border-radius: 13px"></i></div>
+  <b>Frogs</b>
+  <span class="desc">Swap the two rows of frogs in the fewest jumps. Written in Elm.</span>
+</a>
+
+    </div>
+  </div>
+</section>
+
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <span>Ken Youens-Clark</span>
+      <nav aria-label="Elsewhere">
+        <a href="https://github.com/kyclark">GitHub</a>
+        <a href="https://crates.io/users/kyclark">crates.io</a>
+        <a href="https://orcid.org/0000-0001-9961-144X">ORCID</a>
+        <a href="mailto:kyclark@gmail.com">Email</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
