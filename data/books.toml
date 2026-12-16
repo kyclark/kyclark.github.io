@@ -1,0 +1,31 @@
+# From kyclark-elm-land src/Components/Content.elm
+
+[[books]]
+title = "Command-Line Rust"
+url = "https://www.oreilly.com/library/view/command-line-rust/9781098109424/"
+cover = "/img/clr.jpg"
+publisher = "O'Reilly, 2024"
+short = "Learn Rust by rewriting common Unix command-line programs."
+long = "A beginner book for Rust where the reader reimplements common Unix command-line programs."
+code = "https://github.com/kyclark/command-line-rust"
+buy = "https://www.amazon.com/Command-Line-Rust-Project-Based-Primer-Writing/dp/1098109430"
+
+[[books]]
+title = "Mastering Python for Bioinformatics"
+url = "https://py4bfx.com/"
+cover = "/img/biofx_python.jpg"
+publisher = "O'Reilly, 2021"
+short = "Small functions, tests and types, through Rosalind challenges."
+long = "An intermediate text that stresses how to write Python using small functions, tests, and types by creating solutions to problems from the rosalind.info bioinformatics challenges."
+code = "https://github.com/kyclark/biofx_python"
+buy = "https://www.amazon.com/Mastering-Python-Bioinformatics-Documented-Computing-ebook/dp/B0949QP5VJ"
+
+[[books]]
+title = "Tiny Python Projects"
+url = "https://tinypythonprojects.com/"
+cover = "/img/tpp-cover.jpg"
+publisher = "Manning, 2020"
+short = "Short command-line programs that must pass a provided test suite."
+long = "An introductory textbook for Python where the reader writes short, command-line programs that must satisfy a provided test suite."
+code = "https://github.com/kyclark/tiny_python_projects"
+buy = "https://www.amazon.com/Tiny-Python-Projects-testing-puzzles-ebook/dp/B09781TPXB"

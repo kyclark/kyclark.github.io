@@ -1,0 +1,36 @@
+{#- Tera components (Zola 0.23+): registered globally, no import needed.
+    Call as {{<book b={b} large={true} />}} -#}
+
+{#- A book; large shows the bigger cover and the longer description -#}
+{% component book(b: map, large: bool = false) %}
+<article class="book{% if large %} large{% endif %}">
+  <img src="{{ b.cover }}" alt="{{ b.title }} cover">
+  <div>
+    <h3><a href="{{ b.url }}">{{ b.title }}</a></h3>
+    <span class="meta">{{ b.publisher }}</span>
+    <p class="desc">{% if large %}{{ b.long }}{% else %}{{ b.short }}{% endif %}</p>
+    <span class="desc"><a href="{{ b.buy }}">Buy</a> · <a href="{{ b.code }}">Code on GitHub</a></span>
+  </div>
+</article>
+{% endcomponent book %}
+
+{#- A project's card, tagged with its language's label -#}
+{% component project(p: map, languages: array) %}
+{%- set label = p.language %}
+{%- for l in languages %}{% if l.key == p.language %}{% set_global label = l.label %}{% endif %}{% endfor %}
+<a class="card" href="{{ p.url }}">
+  <div class="card-top"><b>{{ p.name }}</b><span class="tag">{{ label }}</span></div>
+  <span class="desc">{{ p.description }}</span>
+</a>
+{% endcomponent project %}
+
+{#- A Featured card on Home, with its row of tiles -#}
+{% component featured(c: map) %}
+<a class="card" href="{{ c.url }}">
+  <div class="mark" aria-hidden="true">
+    {%- for t in c.tiles %}<i style="background: {{ t.color | safe }}; border-radius: {{ t.radius }}"></i>{% endfor -%}
+  </div>
+  <b>{{ c.name }}</b>
+  <span class="desc">{{ c.description }}</span>
+</a>
+{% endcomponent featured %}

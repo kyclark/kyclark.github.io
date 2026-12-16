@@ -1,0 +1,11 @@
+base_url = "https://kyclark.github.io"
+title = "Ken Youens-Clark"
+description = "Ken Youens-Clark: software engineer and author of Tiny Python Projects, Mastering Python for Bioinformatics, and Command-Line Rust."
+
+# site.css is plain CSS in static/, so there is no Sass to compile
+compile_sass = false
+build_search_index = false
+
+[markdown]
+# Write "Ken's" and "--" as typed, not curly quotes or dashes
+smart_punctuation = false

@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{#- The heading and rules are plain HTML; the game itself is the Elm app
+    in frogs/, compiled to static/frogs.js and mounted on #frogs-app -#}
+{% block content %}
+<section class="page-head">
+  <h1>Frogs</h1>
+  <p>This is a game I wrote in Elm. How to play:</p>
+  <ul class="how">
+    <li>Click on a frog to make it move in the direction it faces.</li>
+    <li>A frog can jump directly into the space or over another frog to land in the space.</li>
+    <li>Your goal is to get all the frogs on the left over to the right and vice versa with the fewest number of steps.</li>
+  </ul>
+</section>
+<div id="frogs-app"></div>
+<noscript><p class="status">The game needs JavaScript.</p></noscript>
+<script src="/frogs.js"></script>
+<script>
+  Elm.Frogs.init({ node: document.getElementById("frogs-app") });
+</script>
+{% endblock content %}

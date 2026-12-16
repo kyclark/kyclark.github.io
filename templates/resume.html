@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block content %}
+{%- set r = load_data(path="data/resume.toml") %}
+<section class="page-head">
+  <h1>Resume</h1>
+  <p>{{ r.summary }}</p>
+  <div class="actions">
+    <a class="btn" href="mailto:kyclark@gmail.com">Email</a>
+    <a class="btn" href="https://github.com/kyclark">GitHub</a>
+    <a class="btn" href="https://orcid.org/0000-0001-9961-144X">Publications (ORCID)</a>
+  </div>
+</section>
+
+<section class="facts" aria-label="Skills">
+  {%- for f in r.facts %}
+  <div class="card"><span class="label">{{ f.label }}</span><span>{{ f.value }}</span></div>
+  {%- endfor %}
+</section>
+
+<section class="section">
+  <h2>Experience</h2>
+  <div>
+    {%- for j in r.jobs %}
+    <article class="job">
+      <div class="when">{{ j.when }}</div>
+      <div class="what">
+        <h3>{{ j.role }}</h3>
+        <div class="where">{{ j.at }}</div>
+        <ul>
+          {%- for p in j.points %}
+          <li>{{ p | markdown(inline=true) | safe }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </article>
+    {%- endfor %}
+    <p class="job">{{ r.prior }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Education</h2>
+  <div class="grid two">
+    {%- for e in r.education %}
+    <div class="card"><b>{{ e.degree }}</b><span class="desc">{{ e.where }}</span></div>
+    {%- endfor %}
+  </div>
+</section>
+{% endblock content %}

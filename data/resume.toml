@@ -1,0 +1,91 @@
+# The Resume page. Bullets ("points") are Markdown, so links are [text](url).
+
+summary = """Innovative software engineer with expertise in industry, academia, \
+and research. Highly skilled in the entire software lifecycle, including design, \
+documentation, execution, testing, release, and iteration. Strong experience in \
+mentoring new developers, providing instruction, and maximizing system capabilities."""
+
+prior = "Prior experience at Boston.com/New York Times Digital, Cadence Network, Computer People, Thorsoft, and Bio-Synthesis."
+
+[[facts]]
+label = "Skills"
+value = "Bioinformatics, data engineering, web development, APIs, analysis pipelines, testing/TDD"
+
+[[facts]]
+label = "Languages and technologies"
+value = "Python, Rust, Elm, Perl, bash, WDL, OpenAPI/Swagger, Docker"
+
+[[facts]]
+label = "Databases"
+value = "PostgreSQL, MySQL, SQLite, MongoDB"
+
+[[jobs]]
+when = "June 2024 to present"
+role = "Sr. Scientific Developer"
+at = "University of Arizona · Lab of Dr. Travis Wheeler, College of Pharmacy"
+points = [
+  "[Sufr](https://github.com/TravisWheelerLab/sufr): Rust program for fast, parallel construction and searching of suffix arrays, including support for fully sorted suffixes or partially sorted via maximum query length or spaced seeds. Published on [crates.io](https://crates.io/crates/sufr) (21,000+ downloads).",
+  "[SCULU](https://github.com/TravisWheelerLab/sculu): Rust reimplementation of Subfamily Clustering Using Label Uncertainty, extended from DNA to proteins, that repeatedly merges subfamilies to create reliably distinctive consensus sequences. Also wrote a [Nextflow version](https://github.com/TravisWheelerLab/sculu-nf) to run it on distributed systems.",
+  "[Tallyman](https://github.com/TravisWheelerLab/tallyman): Rust program for extremely fast counting of sequences for [NEAR](https://github.com/TravisWheelerLab/NEAR) (neural embeddings for amino acid relationships).",
+  "[hvpcapture.org](https://hvpcapture.org): Built a site to browse and search the targets of the Human Virome Program hybrid capture panel: a Rust loader into SQLite, a read-only JSON API (axum), and an Elm Land front end.",
+  "[MDRepo.org](https://mdrepo.org): Initiated Elm rewrite of React user interface; updated Django backend and file processing.",
+  "[face](https://github.com/TravisWheelerLab/face): Python extension written in Rust (maturin) for processing FAISS hits.",
+  "Smaller Rust tools for the lab, including [stk2fasta](https://github.com/TravisWheelerLab/stk2fasta) (split Stockholm alignments into FASTA) and [seqr](https://github.com/kyclark/seqr) (a FASTA/FASTQ toolkit).",
+  "Created weekly meetings to teach coding best practices and testing to students and junior developers.",
+]
+
+[[jobs]]
+when = "January 2022 to March 2024"
+role = "Sr. Solutions Engineer"
+at = "DNAnexus"
+points = [
+  "Pre- and post-sales development of custom cloud-based workflow solutions for customers using bash, Python, and WDL/dxCompiler. Worked with dozens of clients in clinical diagnostics, pharma, and research to create new or translate existing on-premises/HPC/DIY-AWS workflows into reliable and performant DNAnexus pipelines.",
+  "Provided new customer training and onboarding with DNAnexus Academy, revising existing materials and creating new ones as needed.",
+  "Led the effort to improve training materials and create a public collection of tutorials at [DNAnexus Academy](http://academy.dnanexus.com).",
+  "Created [dxrs](https://github.com/kyclark/dxrs), a Rust rewrite of the Python command-line tool [dxpy](https://pypi.org/project/dxpy).",
+]
+
+[[jobs]]
+when = "Fall 2021"
+role = "Adjunct Lecturer"
+at = "University of Arizona · Biosystems Engineering Department"
+points = [
+  "Created introductory programming material (published as [Tiny Python Projects](/books/)) and led classroom instruction for undergraduate and graduate students.",
+]
+
+[[jobs]]
+when = "August 2020 to December 2021"
+role = "Data Engineer"
+at = "The Critical Path Institute"
+points = [
+  "Data ingestion tasks for the Rare Disease Clinical Outcome Assessment Consortium, including ETL operations for wearable sensor data.",
+  "Created and built a custom, local mirror of the [ClinicalTrials.gov](http://ClinicalTrials.gov) database in PostgreSQL for C-Path scientists to track and save clinical trials of interest, through a custom website/API written with Rust ([ctloader](https://github.com/kyclark/ctloader)) and Elm/Python/FastAPI ([ctweb](https://github.com/kyclark/ctweb)).",
+]
+
+[[jobs]]
+when = "June 2014 to July 2020"
+role = "Sr. Scientific Developer"
+at = "University of Arizona · Lab of Dr. Bonnie Hurwitz, Biosystems Engineering Department"
+points = [
+  "Created [iMicrobe.us](https://doi.org/10.1093/gigascience/giz083) for research of environmental/metagenomic datasets using Elm, NodeJS, MySQL. Required reverse engineering and web scraping of the [CAMERA](https://en.wikipedia.org/wiki/Community_Cyberinfrastructure_for_Advanced_Microbial_Ecology_Research_and_Analysis) website, database design and loading, and data transfer to save data before the loss of CAMERA funding. Created a web interface to access cloud-based data storage, remotely execute dozens of HPC pipelines at the [Texas Advanced Computing Center](https://tacc.utexas.edu/) via [CyVerse](http://cyverse.org), and retrieve analysis results.",
+  "Tool development and data analysis for research projects, papers, and collaborations.",
+  "Mentoring of students and junior developers, lab presentations.",
+]
+
+[[jobs]]
+when = "May 2001 to May 2014"
+role = "Bioinformatics Manager II"
+at = "Cold Spring Harbor Laboratory · Lab of Drs. Lincoln Stein and Doreen Ware"
+points = [
+  "Project manager for [Gramene](http://gramene.org), a comparative genomics resource for plants, with tasks ranging from database design and loading to front- and back-end web development. Designed and implemented a novel, comprehensive full-text site search.",
+  "Led development of [CMap](https://doi.org/10.1093/bioinformatics/btp458), a web-based tool for visual comparison of genomic maps.",
+  "Created the novel CPAN module [SQL::Translator](https://metacpan.org/pod/SQL::Translator) and led its open-source development team, for conversion of SQL schema DDL (data definition language) from one dialect to another (e.g., Oracle to PostgreSQL) or to other formats such as documentation, entity-relationship diagrams, and automatic code generation.",
+]
+
+[[education]]
+degree = "MS in Biosystems Engineering"
+where = "University of Arizona (Tucson, AZ) · GPA 4.0"
+
+[[education]]
+degree = "BA in English Literature, minor in music"
+where = "University of North Texas (Denton, TX) · GPA 3.9"

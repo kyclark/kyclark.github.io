@@ -1,0 +1,137 @@
+# From kyclark-elm-land src/Components/Content.elm
+
+[[languages]]
+key = "rust"
+label = "Rust"
+
+[[languages]]
+key = "python"
+label = "Python"
+
+[[languages]]
+key = "elm"
+label = "Elm"
+
+[[languages]]
+key = "perl"
+label = "Perl"
+
+[[projects]]
+name = "Sufr"
+url = "https://github.com/TravisWheelerLab/sufr"
+language = "rust"
+description = "Fast, parallel construction and searching of suffix arrays, fully sorted or partially sorted by maximum query length or spaced seeds."
+
+[[projects]]
+name = "SCULU"
+url = "https://github.com/TravisWheelerLab/sculu"
+language = "rust"
+description = "A workflow that repeatedly merges protein subfamilies to create reliably distinctive consensus sequences."
+
+[[projects]]
+name = "Tallyman"
+url = "https://github.com/TravisWheelerLab/tallyman"
+language = "rust"
+description = "Extremely fast counting of sequences for NEAR (neural embeddings for amino acid relationships)."
+
+[[projects]]
+name = "seqr"
+url = "https://github.com/kyclark/seqr"
+language = "rust"
+description = "A FASTA/FASTQ toolkit: count, headers, stats (N50, quartiles, GC%), length and ID filters, and regex search of headers, sequences, or qualities, on both strands and with IUPAC codes."
+
+[[projects]]
+name = "stk2fasta"
+url = "https://github.com/kyclark/stk2fasta"
+language = "rust"
+description = "Splits Stockholm multiple sequence alignments, such as Dfam seeds, into FASTA: one file per family or one stream, selected by ID, ID list, or any annotation field, with gzip in and out."
+
+[[projects]]
+name = "Command-Line Rust"
+url = "https://github.com/kyclark/command-line-rust"
+language = "rust"
+description = "Rust rewrites of common BSD/GNU Unix command-line utilities, from the book."
+
+[[projects]]
+name = "dxrs"
+url = "https://github.com/kyclark/dxrs"
+language = "rust"
+description = "A Rust rewrite of dxpy, the DNAnexus command-line tool."
+
+[[projects]]
+name = "sql-er"
+url = "https://kyclark.github.io/sql-er/"
+language = "rust"
+description = "Draws entity-relationship diagrams from SQL DDL. A command-line tool, and a web page that runs it in the browser."
+
+[[projects]]
+name = "Clinical Trials loader"
+url = "https://github.com/kyclark/ctloader"
+language = "rust"
+description = "Parses the XML from ClinicalTrials.gov and loads it into a PostgreSQL database."
+
+[[projects]]
+name = "Crates on crates.io"
+url = "https://crates.io/users/kyclark"
+language = "rust"
+description = "Everything published to crates.io."
+
+[[projects]]
+name = "Mastering Python for Bioinformatics"
+url = "https://github.com/kyclark/biofx_python"
+language = "python"
+description = "Code, data, and tests for the example programs from the book (O'Reilly, 2021)."
+
+[[projects]]
+name = "Tiny Python Projects"
+url = "https://github.com/kyclark/tiny_python_projects"
+language = "python"
+description = "Code, data, and tests for the example programs from the book (Manning, 2020)."
+
+[[projects]]
+name = "Packages on PyPI"
+url = "https://pypi.org/user/kyclark/"
+language = "python"
+description = "Everything published to PyPI."
+
+[[projects]]
+name = "MDRepo"
+url = "https://mdrepo.org"
+language = "elm"
+description = "An Elm rewrite of the React front end."
+
+[[projects]]
+name = "DNAnexus App Editor"
+url = "https://github.com/kyclark/dxapp-editor"
+language = "elm"
+description = "A form-based editor that correctly generates the complex JSON document describing a DNAnexus app."
+
+[[projects]]
+name = "Tiny Elm Projects"
+url = "https://github.com/kyclark/tiny_elm_projects"
+language = "elm"
+description = "Elm project ideas for an instructional book in the style of Tiny Python Projects."
+
+[[projects]]
+name = "iMicrobe.us"
+url = "https://doi.org/10.1093/gigascience/giz083"
+language = "elm"
+description = "Successor of the CAMERA project for environmental and metagenomic datasets (Elm, NodeJS, MySQL), with the CyVerse Data Store and HPC pipelines at TACC."
+
+[[projects]]
+name = "SQL::Translator"
+url = "https://metacpan.org/pod/SQL::Translator"
+language = "perl"
+description = "Translates SQL schemas between dialects and into documentation and ER diagrams. Started in the early 2000s while developing CMap for Oracle, MySQL, PostgreSQL, and SQLite; managed for many years before transferring ownership."
+
+[[projects]]
+name = "CMap"
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC2773250/"
+language = "perl"
+description = "CMap 1.01: a comparative mapping application for the Internet. Source on SourceForge (gmod/cmap)."
+
+[[projects]]
+name = "Modules on CPAN"
+url = "https://metacpan.org/author/KCLARK"
+language = "perl"
+description = "Everything published to CPAN."

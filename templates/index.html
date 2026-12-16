@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block content %}
+{%- set books = load_data(path="data/books.toml") %}
+{%- set featured = load_data(path="data/featured.toml") %}
+<section class="hero">
+  <h1>Ken Youens-Clark</h1>
+  <p class="lead">Software engineer and author. Senior Scientific Developer in the lab of Dr. Travis Wheeler at the University of Arizona, writing fast Rust tools for bioinformatics, and teaching developers to test their code.</p>
+  <div class="actions">
+    <a class="btn primary" href="/resume/">Resume</a>
+    <a class="btn" href="https://github.com/kyclark">GitHub</a>
+    <a class="btn" href="https://orcid.org/0000-0001-9961-144X">Publications</a>
+    <a class="btn" href="mailto:kyclark@gmail.com">Email</a>
+  </div>
+</section>
+
+<section class="section" id="books">
+  <div class="section-head">
+    <h2>Books</h2>
+    <a class="more" href="/books/">All about the books</a>
+  </div>
+  <div>
+    <div class="books">
+      {%- for b in books.books %}{{<book b={b} large={false} />}}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="featured">
+  <div class="section-head">
+    <h2>Featured</h2>
+    <a class="more" href="/software/">Software</a>
+  </div>
+  <div>
+    <div class="grid two">
+      {%- for c in featured.cards %}{{<featured c={c} />}}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock content %}

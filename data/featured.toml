@@ -1,0 +1,45 @@
+# Home's Featured section: sql-er's web page, then the games.
+# Each card has a small mark: a row of tiles, each a color and a corner radius.
+
+[[cards]]
+name = "sql-er"
+url = "https://kyclark.github.io/sql-er/"
+description = "Paste SQL CREATE TABLE statements and get an entity-relationship diagram, drawn in your browser. Also a command-line tool."
+tiles = [
+  { color = "#0B6BCB", radius = "5px" },
+  { color = "#D5D8DD", radius = "13px" },
+  { color = "#0B6BCB", radius = "5px" },
+]
+
+[[cards]]
+name = "wordr"
+url = "https://kyclark.github.io/wordr/"
+description = "Guess the word: a daily word and unlimited practice, four to seven letters. Add it to an iPhone's home screen to keep it with your apps."
+tiles = [
+  { color = "#3A43A8", radius = "5px" },
+  { color = "#F0B429", radius = "13px" },
+  { color = "#E6E8EC", radius = "5px" },
+  { color = "#3A43A8", radius = "5px" },
+]
+
+[[cards]]
+name = "camr"
+url = "https://kyclark.github.io/camr/"
+description = "Build a shape that, turned on an axle, traces the wave you are given. Explore shapes, hear their waves, or play the levels."
+tiles = [
+  { color = "#FF4F00", radius = "13px" },
+  { color = "#D6D8DC", radius = "13px" },
+  { color = "#FF4F00", radius = "5px" },
+]
+
+[[cards]]
+name = "Frogs"
+url = "/frogs/"
+description = "Swap the two rows of frogs in the fewest jumps. Written in Elm."
+tiles = [
+  { color = "#5DAA3C", radius = "13px" },
+  { color = "#5DAA3C", radius = "13px" },
+  { color = "#FFFFFF; box-shadow: inset 0 0 0 2px #16181D", radius = "13px" },
+  { color = "#5DAA3C", radius = "13px" },
+  { color = "#5DAA3C", radius = "13px" },
+]

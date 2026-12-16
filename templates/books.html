@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+{%- set books = load_data(path="data/books.toml") %}
+<section class="page-head">
+  <h1>Books</h1>
+  <p>Each book is built around small programs and the tests they must pass. The code for every one is on GitHub.</p>
+</section>
+<div class="books">
+  {%- for b in books.books %}{{<book b={b} large={true} />}}{% endfor %}
+</div>
+{% endblock content %}

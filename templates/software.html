@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{#- One template for /software/ (all) and /software/<language>/:
+    a page's extra.language picks the language, if any -#}
+{% block content %}
+{%- set data = load_data(path="data/software.toml") %}
+{%- set lang = page.extra.language | default(value="") %}
+<section class="page-head">
+  <h1>Software</h1>
+  <p>Tools, libraries, and the code from the books, by language.</p>
+</section>
+<nav class="chips" aria-label="Language">
+  <a class="chip" href="/software/" aria-current="{% if lang == "" %}true{% else %}false{% endif %}">All</a>
+  {%- for l in data.languages %}
+  <a class="chip" href="/software/{{ l.key }}/" aria-current="{% if lang == l.key %}true{% else %}false{% endif %}">{{ l.label }}</a>
+  {%- endfor %}
+</nav>
+<div class="grid two" style="margin-top: 24px">
+  {%- for p in data.projects %}
+  {%- if lang == "" or p.language == lang %}{{<project p={p} languages={data.languages} />}}{% endif %}
+  {%- endfor %}
+</div>
+{%- if lang == "" %}
+<script>
+  // Old links were /software#rust; send them to /software/rust/
+  (function () {
+    var h = location.hash.slice(1);
+    if ([{% for l in data.languages %}"{{ l.key }}"{% if not loop.last %}, {% endif %}{% endfor %}].indexOf(h) >= 0) {
+      location.replace("/software/" + h + "/");
+    }
+  })();
+</script>
+{%- endif %}
+{% endblock content %}
